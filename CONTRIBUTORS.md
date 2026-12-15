@@ -1,12 +1,14 @@
 <div align="center">
 
-# 🎓 Dataset Contributors
+# 🎓 Project Contributors
 
 ### PEP DSA Students – St. Joseph's College of Engineering & St. Joseph's Institute of Technology, Chennai
 
 The handwritten Tamil letters in [`tamil_handwritten_Dataset/`](tamil_handwritten_Dataset/) were written, scanned and labelled by these students. Thank you! 🙏
 
-Every contributor is also credited as a **co-author** in the repository's commit history.
+[The original 57 dataset contributors are credited as co-authors](https://github.com/thameemhub/Tamil_Character_Recognition_DSA_Contribution/commit/dc3d73f65eed68ce2d70ec4f9407efdc0479624b).
+
+The project was created by [**Mohammed Thameem Sulthan M**](https://github.com/thameemhub) (3rd Year) with guidance from [**Sam V George**](https://github.com/SamVGeorge), **PEP DSA Mentor**.
 
 **SJCE** = St. Joseph's College of Engineering · **SJIT** = St. Joseph's Institute of Technology
 
@@ -16,36 +18,37 @@ Every contributor is also credited as a **co-author** in the repository's commit
 
 | # | | Name | Department | College | GitHub |
 |:---:|:---:|---|:---:|:---:|---|
-| 1 | <img src="https://github.com/lakshminarayanansurya.png?size=60" width="32" height="32"> | **Lakshminarayanan R** | ADS | SJIT | [@lakshminarayanansurya](https://github.com/lakshminarayanansurya) |
-| 2 | <img src="https://github.com/Ashiq8.png?size=60" width="32" height="32"> | **Syed Ashique Y** | ADS | SJIT | [@Ashiq8](https://github.com/Ashiq8) |
-| 3 | <img src="https://github.com/sanjana658.png?size=60" width="32" height="32"> | **T. Sanjana** | ADS | SJCE | [@sanjana658](https://github.com/sanjana658) |
-| 4 | <img src="https://github.com/THEERAJ2006.png?size=60" width="32" height="32"> | **Theeraj J** | ADS | SJCE | [@THEERAJ2006](https://github.com/THEERAJ2006) |
-| 5 | <img src="https://github.com/RoshiniSelwyn.png?size=60" width="32" height="32"> | **Roshini S T S** | IT | SJCE | [@RoshiniSelwyn](https://github.com/RoshiniSelwyn) |
-| 6 | <img src="https://github.com/LINGESH-0511.png?size=60" width="32" height="32"> | **Lingesh N** | ADS | SJCE | [@LINGESH-0511](https://github.com/LINGESH-0511) |
-| 7 | <img src="https://github.com/darshu-AI.png?size=60" width="32" height="32"> | **Priyadarshini R** | ADS | SJCE | [@darshu-AI](https://github.com/darshu-AI) |
-| 8 | <img src="https://github.com/hiboobesh-collab.png?size=60" width="32" height="32"> | **Boobesh B** | ADS | SJIT | [@hiboobesh-collab](https://github.com/hiboobesh-collab) |
-| 9 | <img src="https://github.com/Dhanuraj-22.png?size=60" width="32" height="32"> | **Dhanushree R** | CSE | SJIT | [@Dhanuraj-22](https://github.com/Dhanuraj-22) |
-| 10 | <img src="https://github.com/vidhyaveeranellu.png?size=60" width="32" height="32"> | **Vidhya V** | ADS | SJCE | [@vidhyaveeranellu](https://github.com/vidhyaveeranellu) |
-| 11 | <img src="https://github.com/roshk10.png?size=60" width="32" height="32"> | **Roshan Raguraman** | CSE | SJIT | [@roshk10](https://github.com/roshk10) |
-| 12 | <img src="https://github.com/pavithrakrishnan0705-code.png?size=60" width="32" height="32"> | **Pavithra N K** | CSE | SJIT | [@pavithrakrishnan0705-code](https://github.com/pavithrakrishnan0705-code) |
-| 13 | <img src="https://github.com/Jeevan-git-06.png?size=60" width="32" height="32"> | **Jeevan S A** | CSE | SJIT | [@Jeevan-git-06](https://github.com/Jeevan-git-06) |
-| 14 | <img src="https://github.com/Akashgks.png?size=60" width="32" height="32"> | **Akash G K S** | CSE | SJIT | [@Akashgks](https://github.com/Akashgks) |
-| 15 | <img src="https://github.com/Poojabala30.png?size=60" width="32" height="32"> | **Pooja B** | ADS | SJCE | [@Poojabala30](https://github.com/Poojabala30) |
-| 16 | <img src="https://github.com/gowtham007777.png?size=60" width="32" height="32"> | **Gowtham S** | AML | SJCE | [@gowtham007777](https://github.com/gowtham007777) |
-| 17 | <img src="https://github.com/dhanushkumar46.png?size=60" width="32" height="32"> | **Dhanush Kumar T** | IT | SJIT | [@dhanushkumar46](https://github.com/dhanushkumar46) |
-| 18 | <img src="https://github.com/Sibirichard06.png?size=60" width="32" height="32"> | **Sibi Richard. J** | CSE | SJCE | [@Sibirichard06](https://github.com/Sibirichard06) |
-| 19 | <img src="https://github.com/VijayReddy-07.png?size=60" width="32" height="32"> | **Vijay Reddy S** | CSE | SJCE | [@VijayReddy-07](https://github.com/VijayReddy-07) |
-| 20 | <img src="https://github.com/jayasurya18pappa.png?size=60" width="32" height="32"> | **Jayasurya PV** | IT | SJIT | [@jayasurya18pappa](https://github.com/jayasurya18pappa) |
-| 21 | <img src="https://github.com/Sherinovia19.png?size=60" width="32" height="32"> | **Sherin Ovia** | ADS | SJCE | [@Sherinovia19](https://github.com/Sherinovia19) |
-| 22 | <img src="https://github.com/Sangamithradillibabu.png?size=60" width="32" height="32"> | **Sangamithra Dillibabu** | ADS | SJCE | [@Sangamithradillibabu](https://github.com/Sangamithradillibabu) |
-| 23 | <img src="https://github.com/jeevashakthi06-cmd.png?size=60" width="32" height="32"> | **Jeeva Shakthi L** | IT | SJIT | [@jeevashakthi06-cmd](https://github.com/jeevashakthi06-cmd) |
-| 24 | <img src="https://github.com/rrtka.png?size=60" width="32" height="32"> | **R Ritika** | IT | SJCE | [@rrtka](https://github.com/rrtka) |
-| 25 | <img src="https://github.com/levinesh05r-sys.png?size=60" width="32" height="32"> | **Levinesh R** | IT | SJIT | [@levinesh05r-sys](https://github.com/levinesh05r-sys) |
-| 26 |  | **Hanash Wanis A F** | IT | SJIT | — |
-| 27 | <img src="https://github.com/raghuls48.png?size=60" width="32" height="32"> | **Raghul S** | ADS | SJCE | [@raghuls48](https://github.com/raghuls48) |
-| 28 | <img src="https://github.com/Jaishnavi22.png?size=60" width="32" height="32"> | **Jaishnavi P** | IT | SJIT | [@Jaishnavi22](https://github.com/Jaishnavi22) |
-| 29 | <img src="https://github.com/kaviraj-debug.png?size=60" width="32" height="32"> | **Kaviraj R** | CSE | SJIT | [@kaviraj-debug](https://github.com/kaviraj-debug) |
-| 30 | <img src="https://github.com/sadhanak195.png?size=60" width="32" height="32"> | **Sadhana K** | ADS | SJCE | [@sadhanak195](https://github.com/sadhanak195) |
+| 1 | <img src="https://github.com/thameemhub.png?size=60" width="32" height="32" alt="Mohammed Thameem Sulthan M"> | **Mohammed Thameem Sulthan M** | ADS | SJCE | [@thameemhub](https://github.com/thameemhub) |
+| 2 | <img src="https://github.com/lakshminarayanansurya.png?size=60" width="32" height="32"> | **Lakshminarayanan R** | ADS | SJIT | [@lakshminarayanansurya](https://github.com/lakshminarayanansurya) |
+| 3 | <img src="https://github.com/Ashiq8.png?size=60" width="32" height="32"> | **Syed Ashique Y** | ADS | SJIT | [@Ashiq8](https://github.com/Ashiq8) |
+| 4 | <img src="https://github.com/sanjana658.png?size=60" width="32" height="32"> | **T. Sanjana** | ADS | SJCE | [@sanjana658](https://github.com/sanjana658) |
+| 5 | <img src="https://github.com/THEERAJ2006.png?size=60" width="32" height="32"> | **Theeraj J** | ADS | SJCE | [@THEERAJ2006](https://github.com/THEERAJ2006) |
+| 6 | <img src="https://github.com/RoshiniSelwyn.png?size=60" width="32" height="32"> | **Roshini S T S** | IT | SJCE | [@RoshiniSelwyn](https://github.com/RoshiniSelwyn) |
+| 7 | <img src="https://github.com/LINGESH-0511.png?size=60" width="32" height="32"> | **Lingesh N** | ADS | SJCE | [@LINGESH-0511](https://github.com/LINGESH-0511) |
+| 8 | <img src="https://github.com/darshu-AI.png?size=60" width="32" height="32"> | **Priyadarshini R** | ADS | SJCE | [@darshu-AI](https://github.com/darshu-AI) |
+| 9 | <img src="https://github.com/hiboobesh-collab.png?size=60" width="32" height="32"> | **Boobesh B** | ADS | SJIT | [@hiboobesh-collab](https://github.com/hiboobesh-collab) |
+| 10 | <img src="https://github.com/Dhanuraj-22.png?size=60" width="32" height="32"> | **Dhanushree R** | CSE | SJIT | [@Dhanuraj-22](https://github.com/Dhanuraj-22) |
+| 11 | <img src="https://github.com/vidhyaveeranellu.png?size=60" width="32" height="32"> | **Vidhya V** | ADS | SJCE | [@vidhyaveeranellu](https://github.com/vidhyaveeranellu) |
+| 12 | <img src="https://github.com/roshk10.png?size=60" width="32" height="32"> | **Roshan Raguraman** | CSE | SJIT | [@roshk10](https://github.com/roshk10) |
+| 13 | <img src="https://github.com/pavithrakrishnan0705-code.png?size=60" width="32" height="32"> | **Pavithra N K** | CSE | SJIT | [@pavithrakrishnan0705-code](https://github.com/pavithrakrishnan0705-code) |
+| 14 | <img src="https://github.com/Jeevan-git-06.png?size=60" width="32" height="32"> | **Jeevan S A** | CSE | SJIT | [@Jeevan-git-06](https://github.com/Jeevan-git-06) |
+| 15 | <img src="https://github.com/Akashgks.png?size=60" width="32" height="32"> | **Akash G K S** | CSE | SJIT | [@Akashgks](https://github.com/Akashgks) |
+| 16 | <img src="https://github.com/Poojabala30.png?size=60" width="32" height="32"> | **Pooja B** | ADS | SJCE | [@Poojabala30](https://github.com/Poojabala30) |
+| 17 | <img src="https://github.com/gowtham007777.png?size=60" width="32" height="32"> | **Gowtham S** | AML | SJCE | [@gowtham007777](https://github.com/gowtham007777) |
+| 18 | <img src="https://github.com/dhanushkumar46.png?size=60" width="32" height="32"> | **Dhanush Kumar T** | IT | SJIT | [@dhanushkumar46](https://github.com/dhanushkumar46) |
+| 19 | <img src="https://github.com/Sibirichard06.png?size=60" width="32" height="32"> | **Sibi Richard. J** | CSE | SJCE | [@Sibirichard06](https://github.com/Sibirichard06) |
+| 20 | <img src="https://github.com/VijayReddy-07.png?size=60" width="32" height="32"> | **Vijay Reddy S** | CSE | SJCE | [@VijayReddy-07](https://github.com/VijayReddy-07) |
+| 21 | <img src="https://github.com/jayasurya18pappa.png?size=60" width="32" height="32"> | **Jayasurya PV** | IT | SJIT | [@jayasurya18pappa](https://github.com/jayasurya18pappa) |
+| 22 | <img src="https://github.com/Sherinovia19.png?size=60" width="32" height="32"> | **Sherin Ovia** | ADS | SJCE | [@Sherinovia19](https://github.com/Sherinovia19) |
+| 23 | <img src="https://github.com/Sangamithradillibabu.png?size=60" width="32" height="32"> | **Sangamithra Dillibabu** | ADS | SJCE | [@Sangamithradillibabu](https://github.com/Sangamithradillibabu) |
+| 24 | <img src="https://github.com/jeevashakthi06-cmd.png?size=60" width="32" height="32"> | **Jeeva Shakthi L** | IT | SJIT | [@jeevashakthi06-cmd](https://github.com/jeevashakthi06-cmd) |
+| 25 | <img src="https://github.com/rrtka.png?size=60" width="32" height="32"> | **R Ritika** | IT | SJCE | [@rrtka](https://github.com/rrtka) |
+| 26 | <img src="https://github.com/levinesh05r-sys.png?size=60" width="32" height="32"> | **Levinesh R** | IT | SJIT | [@levinesh05r-sys](https://github.com/levinesh05r-sys) |
+| 27 |  | **Hanash Wanis A F** | IT | SJIT | — |
+| 28 | <img src="https://github.com/raghuls48.png?size=60" width="32" height="32"> | **Raghul S** | ADS | SJCE | [@raghuls48](https://github.com/raghuls48) |
+| 29 | <img src="https://github.com/Jaishnavi22.png?size=60" width="32" height="32"> | **Jaishnavi P** | IT | SJIT | [@Jaishnavi22](https://github.com/Jaishnavi22) |
+| 30 | <img src="https://github.com/kaviraj-debug.png?size=60" width="32" height="32"> | **Kaviraj R** | CSE | SJIT | [@kaviraj-debug](https://github.com/kaviraj-debug) |
+| 31 | <img src="https://github.com/sadhanak195.png?size=60" width="32" height="32"> | **Sadhana K** | ADS | SJCE | [@sadhanak195](https://github.com/sadhanak195) |
 
 ## 🥈 2nd Year
 

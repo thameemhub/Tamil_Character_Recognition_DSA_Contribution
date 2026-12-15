@@ -14,11 +14,18 @@
 ![ONNX](https://img.shields.io/badge/ONNX%20Runtime-005CED?logo=onnx&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 
-[🎓 Contributors](#-dataset-contributors) • [📊 Results](#-results) • [🗂️ Dataset](#%EF%B8%8F-the-dataset) • [🚀 Quick start](#-quick-start) • [📚 Reports](#-reports)
+[🎓 Contributors](#project-contributors) • [📊 Results](#-results) • [🗂️ Dataset](#%EF%B8%8F-the-dataset) • [🚀 Quick start](#-quick-start) • [📚 Reports](#-reports)
 
 </div>
 
 ---
+
+## Project contributors
+
+| Contributor | Role |
+|---|---|
+| <img src="https://github.com/thameemhub.png?size=60" width="32" height="32" alt=""> [**Mohammed Thameem Sulthan M**](https://github.com/thameemhub) | Project creator · 3rd Year, ADS, SJCE |
+| <img src="https://github.com/SamVGeorge.png?size=60" width="32" height="32" alt=""> [**Sam V George**](https://github.com/SamVGeorge) | PEP DSA Mentor |
 
 > [!IMPORTANT]
 > ## 🎓 Dataset collected by PEP DSA Students
@@ -37,6 +44,7 @@
 The **PEP DSA students** who wrote, scanned and labelled the handwritten letters:
 
 <p align="center">
+<a href="https://github.com/thameemhub" title="Mohammed Thameem Sulthan M · 3rd Year"><img src="https://github.com/thameemhub.png?size=80" width="56" height="56" alt="Mohammed Thameem Sulthan M"></a>
 <a href="https://github.com/lakshminarayanansurya" title="Lakshminarayanan R"><img src="https://github.com/lakshminarayanansurya.png?size=80" width="56" height="56" alt="Lakshminarayanan R"></a>
 <a href="https://github.com/Ashiq8" title="Syed Ashique Y"><img src="https://github.com/Ashiq8.png?size=80" width="56" height="56" alt="Syed Ashique Y"></a>
 <a href="https://github.com/sanjana658" title="T. Sanjana"><img src="https://github.com/sanjana658.png?size=80" width="56" height="56" alt="T. Sanjana"></a>
@@ -97,7 +105,7 @@ The **PEP DSA students** who wrote, scanned and labelled the handwritten letters
 <details>
 <summary><b>📜 See all names</b></summary>
 
-Lakshminarayanan R · Syed Ashique Y · T. Sanjana · Theeraj J · Roshini S T S · Lingesh N · Priyadarshini R · Boobesh B · Dhanushree R · Vidhya V · Roshan Raguraman · Pavithra N K · Jeevan S A · Akash G K S · Pooja B · Gowtham S · Dhanush Kumar T · Sibi Richard. J · Vijay Reddy S · Jayasurya PV · Sherin Ovia · Sangamithra Dillibabu · Jeeva Shakthi L · R Ritika · Levinesh R · Hanash Wanis A F · Raghul S · Jaishnavi P · Kaviraj R · Sadhana K · Hareesh Kumar. S · Sam Rohit I · Felshia Mary E · Pooja P · Chittesh Kumar S · Srivathsan N · Abhinaya T · Vishal S · D Bhoopesh Sakthi Sudhan · Krisnapriyaa · Dharani R · Maroju Lahari · Jeffina Hepzibah C · Jerfiya J R · Srinath S · Rithishsudarsan A S · Seba Varshini M · Jeevitha S · K. Sahaana · Devin Infant M A · Anusha K · Theophlina Roslynd T · Patricia Mary G · Vaishali G · Sandra. B · Kesin S · Stanso S
+[**Mohammed Thameem Sulthan M**](https://github.com/thameemhub) (3rd Year) · Lakshminarayanan R · Syed Ashique Y · T. Sanjana · Theeraj J · Roshini S T S · Lingesh N · Priyadarshini R · Boobesh B · Dhanushree R · Vidhya V · Roshan Raguraman · Pavithra N K · Jeevan S A · Akash G K S · Pooja B · Gowtham S · Dhanush Kumar T · Sibi Richard. J · Vijay Reddy S · Jayasurya PV · Sherin Ovia · Sangamithra Dillibabu · Jeeva Shakthi L · R Ritika · Levinesh R · Hanash Wanis A F · Raghul S · Jaishnavi P · Kaviraj R · Sadhana K · Hareesh Kumar. S · Sam Rohit I · Felshia Mary E · Pooja P · Chittesh Kumar S · Srivathsan N · Abhinaya T · Vishal S · D Bhoopesh Sakthi Sudhan · Krisnapriyaa · Dharani R · Maroju Lahari · Jeffina Hepzibah C · Jerfiya J R · Srinath S · Rithishsudarsan A S · Seba Varshini M · Jeevitha S · K. Sahaana · Devin Infant M A · Anusha K · Theophlina Roslynd T · Patricia Mary G · Vaishali G · Sandra. B · Kesin S · Stanso S
 
 </details>
 
